@@ -246,6 +246,23 @@ blockquote {
   font-style:italic;
 }
 
+.callout {
+  border-left:3px solid #002D72;
+  background:#f3f6fb;
+  border-radius:0 6px 6px 0;
+  margin:0 0 1em;
+  padding:10px 16px;
+}
+
+.callout p {
+  margin:0;
+}
+
+.callout .cta {
+  color:#e74d3c;
+  font-weight:bold;
+}
+
 code, pre {
   font-family:Monaco, Bitstream Vera Sans Mono, Lucida Console, Terminal, Consolas, Liberation Mono, DejaVu Sans Mono, Courier New, monospace;
   color:#333;
