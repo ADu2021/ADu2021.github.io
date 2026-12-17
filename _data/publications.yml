@@ -23,7 +23,7 @@ main:
     authors: Gabriel Moreira, <strong>Yiyang Du</strong>, Manuel Marques, Joao Costeira, Chenyan Xiong
     conference_short: ICLR 2027
     conference: To appear in Proceedings of <strong>ICLR 2027</strong>
-    pdf: https://openreview.net/forum?id=yNRtPgK6Rg
+    pdf: https://openreview.net/pdf?id=yNRtPgK6Rg
     image: ./assets/img/CSP_figure1.png
 
   - title: "AdaMMS: Model Merging for Heterogeneous Multimodal Large Language Models with Unsupervised Coefficient Optimization"
