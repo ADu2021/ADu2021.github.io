@@ -11,13 +11,21 @@ main:
 
   - title: "EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training"
     authors: <strong>Yiyang Du</strong>, Zhanqiu Guo, Haochen Zhang, Annabella Macaluso, Xin Ye, Liu Ren, Yonatan Bisk, Chenyan Xiong
-    conference_short: Preprint
+    conference_short: ICLR 2027
+    conference: In Proceedings of <strong>ICLR 2027</strong>
     pdf: https://arxiv.org/abs/2604.20012
     # code: https://github.com/THUNLP-MT/AdaMMS
     page: https://adu2021.github.io/blog/EmbodiedMidtrain/
     image: ./assets/img/COLM26-Figure1.png
     notes: FMEA @ CVPR 2026 Best Paper Award
   
+  - title: "Learning World Models with Contingent Self-Prediction"
+    authors: Gabriel Moreira, <strong>Yiyang Du</strong>, Manuel Marques, Joao Costeira, Chenyan Xiong
+    conference_short: ICLR 2027
+    conference: In Proceedings of <strong>ICLR 2027</strong>
+    pdf: https://openreview.net/forum?id=yNRtPgK6Rg
+    image: ./assets/img/CSP_figure1.png
+
   - title: "AdaMMS: Model Merging for Heterogeneous Multimodal Large Language Models with Unsupervised Coefficient Optimization"
     authors: <strong>Yiyang Du*</strong>, Xiaochen Wang*, Chi Chen*, Jiabo Ye, Yiru Wang, Peng Li, Ming Yan, Ji Zhang, Fei Huang, Zhifang Sui, Maosong Sun, Yang Liu
     conference_short: CVPR 2025
