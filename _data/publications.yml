@@ -12,7 +12,7 @@ main:
   - title: "EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training"
     authors: <strong>Yiyang Du</strong>, Zhanqiu Guo, Haochen Zhang, Annabella Macaluso, Xin Ye, Liu Ren, Yonatan Bisk, Chenyan Xiong
     conference_short: ICLR 2027
-    conference: To appear in <strong>ICLR 2027</strong>
+    conference: To appear in Proceedings of <strong>ICLR 2027</strong>
     pdf: https://arxiv.org/abs/2604.20012
     # code: https://github.com/THUNLP-MT/AdaMMS
     page: https://adu2021.github.io/blog/EmbodiedMidtrain/
@@ -22,7 +22,7 @@ main:
   - title: "Learning World Models with Contingent Self-Prediction"
     authors: Gabriel Moreira, <strong>Yiyang Du</strong>, Manuel Marques, Joao Costeira, Chenyan Xiong
     conference_short: ICLR 2027
-    conference: To appear in <strong>ICLR 2027</strong>
+    conference: To appear in Proceedings of <strong>ICLR 2027</strong>
     pdf: https://openreview.net/forum?id=yNRtPgK6Rg
     image: ./assets/img/CSP_figure1.png
 
