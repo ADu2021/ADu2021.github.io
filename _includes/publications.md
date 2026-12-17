@@ -36,6 +36,9 @@
       {% if link.notes %} 
       <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
       {% endif %}
+      {% if link.status %} 
+      <i style="color:#828282">{{ link.status }}</i>
+      {% endif %}
       {% if link.others %} 
       {{ link.others }}
       {% endif %}
